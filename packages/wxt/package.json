@@ -74,7 +74,7 @@
     "@faker-js/faker": "^10.2.0",
     "@types/fs-extra": "^11.0.4",
     "@types/lodash.merge": "^4.6.9",
-    "@types/node": "^20.17.6",
+    "@types/node": "^25.3.0",
     "@types/normalize-path": "^3.0.2",
     "@types/prompts": "^2.4.9",
     "eslint": "^9.38.0",
